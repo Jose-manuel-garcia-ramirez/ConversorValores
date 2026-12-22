@@ -14,7 +14,6 @@ Además, cuenta con funciones para limpiar los campos, validar errores de entrad
 * `MainActivity.java`: Controlador principal de la actividad.
 * `activity_main.xml`: Diseño de la interfaz gráfica en formato XML.
 * `strings.xml`: Fichero de recursos con los textos de la app.
-* `Trabajo_de_Enfoque_PMDM.docx`: Memoria técnica entregada para la evaluación del proyecto.
 
 ## Cómo ejecutar la app
 1. Clonar o descargar el repositorio.
