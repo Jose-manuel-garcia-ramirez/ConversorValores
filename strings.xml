@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Conversor de Valores</string>
+    <string name="hint_ingresar_valor">Ingrese un valor numérico</string>
+    <string name="titulo_tipo_conversion">Seleccione tipo de conversión:</string>
+    <string name="rb_moneda">Moneda (Euros a Dólares)</string>
+    <string name="rb_tiempo">Tiempo (Horas a Minutos)</string>
+    <string name="rb_velocidad">Velocidad (Km/h a m/s)</string>
+    <string name="btn_calcular">Calcular</string>
+    <string name="btn_borrar">Borrar</string>
+    <string name="btn_guardar">Guardar</string>
+    <string name="btn_mostrar">Mostrar</string>
+    <string name="txt_resultado_inicial">Resultado: --</string>
+    <string name="error_campo_vacio">Por favor, ingrese un valor válido.</string>
+    <string name="error_opcion_no_seleccionada">Seleccione una opción de conversión.</string>
+    <string name="msg_guardado_exito">Conversión guardada correctamente.</string>
+    <string name="msg_no_hay_guardados">No hay conversiones guardadas.</string>
+</resources>
